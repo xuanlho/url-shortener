@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://url-shortener-production-5e5f.up.railway.app';
 
 export interface URLData {
   id: number;

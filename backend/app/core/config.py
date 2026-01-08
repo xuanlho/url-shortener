@@ -2,10 +2,12 @@ from pydantic_settings import BaseSettings
 from functools import lru_cache
 
 
+import os
+
 class Settings(BaseSettings):
     app_name: str = "URL Shortener"
     database_url: str = "sqlite:///./shortener.db"
-    base_url: str = "http://localhost:8000"
+    base_url: str = os.getenv("BASE_URL", "https://url-shortener-production-5e5f.up.railway.app")
 
     class Config:
         env_file = ".env"
