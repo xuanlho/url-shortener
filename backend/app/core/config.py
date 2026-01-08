@@ -7,7 +7,7 @@ import os
 class Settings(BaseSettings):
     app_name: str = "URL Shortener"
     database_url: str = "sqlite:///./shortener.db"
-    base_url: str = os.getenv("BASE_URL", "https://url-shortener-production-5e5f.up.railway.app")
+    base_url: str = os.getenv("BASE_URL", "https://xho.up.railway.app")
 
     class Config:
         env_file = ".env"
